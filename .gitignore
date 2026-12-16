@@ -1,0 +1,19 @@
+# Dependency‑free project — no build step, no node_modules
+# Static assets only
+*.html
+*.css
+*.js
+*.png
+*.jpg
+*.svg
+*.json
+!.gitignore
+!README.md
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temp / cache
+.htmp/
