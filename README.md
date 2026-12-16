@@ -71,7 +71,7 @@ No build toolchain required. Follow these steps to run locally:
    cd CyberCircuit-3D
    ```
 
-2. **Serve the files** — since the game uses ES‑modules–style `type="module"` and relative imports, serve from a local HTTP server (VS Code **Live Server**, `python -m http.server`, `npx serve`, etc.):
+2. **Serve the files** (or open `index.html` directly) — the game is a single self-contained HTML file. For the best experience (especially Web Audio), serve from a local HTTP server (VS Code **Live Server**, `python -m http.server`, `npx serve`, etc.):
    ```bash
    # Using Python
    python -m http.server 4173
