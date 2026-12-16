@@ -26,7 +26,13 @@ Play the game instantly — no install, no download:
 
 > **[Open in GitHub Pages →](https://enesbinmalik.github.io/CyberCircuit-3D/)**
 
-The demo loads the same `index.html` from the `main` branch. First‑time load may take ~2 seconds while the Web Audio context resumes; thereafter it runs at 60 fps with zero dependencies.
+The demo loads the same `index.html` from the `main` branch. First‑time load may take ~2 seconds while the Web Audio context resumes; thereafter it runs at 60 fps with zero dependencies.
+
+## Screenshots
+
+![Gameplay](docs/ekran-1.png)
+
+![Paused](docs/ekran-2.png)
 
 ## Project Summary
 
@@ -40,7 +46,7 @@ Core gameplay loops:
 4. **Progressive difficulty** — speed scales with √score; obstacle density and “corrupted” / “laser” tier increase as you progress.
 5. **Local persistence** — high score and mute preference survive browser restarts.
 
-The entire game is ~76 KB of HTML + CSS + JS, runs on any modern browser, and requires **no build step** or external dependencies. It’s ideal forCodeAlpha, portfolio, or “no‑dependency” showcase contexts.
+The entire game is ~76 KB of HTML + CSS + JS, runs on any modern browser, and requires **no build step** or external dependencies. It’s ideal for portfolio or “no‑dependency” showcase contexts.
 
 ## Gameplay & Controls
 
